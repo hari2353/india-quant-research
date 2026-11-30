@@ -29,6 +29,12 @@ Yahoo Finance is used only as a research-data adapter. It is not an exchange dat
 treated as a production market-data feed. For Zerodha execution, use the official Kite Connect API and verify
 the current pricing, data rights and SEBI/broker requirements before connecting an account.
 
+## Self-improving research loop
+
+The paper-first breaker, critic and hypothesis ledger are documented in
+`docs/self-improving-loop.md`. They gate research ideas; they do not trade,
+promote strategies, or override the broker kill switch.
+
 ## Run
 
 ```powershell
